@@ -1,13 +1,13 @@
 {
-  "id": "p00l000/kaggle-playground-11-26",
-  "title": "kaggle-playground-11-26",
+  "id": "p00l000/kaggle-playground-12-26",
+  "title": "kaggle-playground-12-26",
   "code_file": "launcher.py",
   "language": "python",
   "kernel_type": "script",
   "is_private": true,
   "enable_gpu": true,
   "enable_internet": true,
-  "dataset_sources": ["p00l000/kaggle-playground-11-26-perso"],
+  "dataset_sources": ["p00l000/kaggle-playground-12-26-perso"],
   "competition_sources": [],
   "kernel_sources": []
 }

@@ -1,6 +1,6 @@
 import subprocess, sys, os
 
-REPO = "https://github.com/P00l000/kaggle_playground_11-26.git"
+REPO = "https://github.com/P00l000/kaggle_playground_12-26.git"
 DEST = "/tmp/repo"          # /tmp so the repo isn't included in the output
 NOTEBOOK = "src/train.ipynb"    # path of your notebook inside the repo
 
